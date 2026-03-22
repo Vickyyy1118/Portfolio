@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Magapu Venkatesh | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Poppins',sans-serif;background:#0a0f1c;color:#fff}
+nav{display:flex;justify-content:space-between;padding:20px 50px;position:fixed;width:100%;background:rgba(10,15,28,0.9)}
+nav a{color:#fff;margin-left:20px;text-decoration:none}
+header{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+header h1{font-size:60px;margin:0}
+header span{color:#38bdf8}
+header p{color:#94a3b8}
+.btn{margin-top:20px;padding:12px 25px;background:#38bdf8;border:none;border-radius:25px;color:#000;font-weight:600;cursor:pointer}
+section{padding:100px 50px;max-width:1100px;margin:auto}
+h2{text-align:center;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{background:#111827;padding:25px;border-radius:15px;transition:.3s}
+.card:hover{transform:translateY(-10px)}
+.tag{background:#38bdf8;color:#000;padding:5px 10px;border-radius:10px;font-size:12px;margin:5px 5px 0 0;display:inline-block}
+.contact{text-align:center}
+footer{text-align:center;padding:20px;background:#111827;color:#94a3b8}
+a.btn-link{display:inline-block;margin-top:10px;color:#38bdf8}
+</style>
+</head>
+<body>
+
+<nav>
+<div><b>Venkatesh</b></div>
+<div>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<header>
+<h1>Hi, I'm <span>M Venkatesh</span></h1>
+<p>AI & ML Student | Building Intelligent Systems</p>
+<button class="btn" onclick="document.getElementById('projects').scrollIntoView()">View Projects</button>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<p style="text-align:center;max-width:700px;margin:auto">
+AI & ML student focused on building data-driven solutions for real-world problems across fintech, healthcare, and education.
+<br><br>
+Skilled in developing and optimizing machine learning models, with a strong balance of technical expertise and creative design thinking.
+</p>
+</section>
+
+<section id="skills">
+<h2>Technical Skills</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Programming Languages</h3>
+<p>Python</p>
+<p>Java</p>
+<p>JavaScript</p>
+<p>C++</p>
+<p>SQL</p>
+</div>
+
+<div class="card">
+<h3>AI/ML Frameworks</h3>
+<p>TensorFlow</p>
+<p>PyTorch</p>
+<p>Scikit-learn</p>
+<p>NLTK</p>
+</div>
+
+<div class="card">
+<h3>Tools & Technologies</h3>
+<p>Git</p>
+<p>Docker</p>
+<p>MongoDB</p>
+<p>AWS</p>
+<p>VS Code</p>
+<p>Jupyter Notebook</p>
+<p>Canva</p>
+<p>Blender</p>
+</div>
+
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="grid">
+<div class="card">
+<h3>Intern</h3>
+<p><b>Zigma Neural</b> | Paid Internship | March 5 – Present</p>
+<p>Gaining hands-on experience in developing real-world AI and machine learning solutions, working with practical datasets, and applying industry-level techniques.</p>
+<span class="tag">Experience</span><span class="tag">AI/ML</span>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Quantum ML Fraud Detection</h3>
+<p>Advanced fraud detection system using Quantum ML.</p>
+<span class="tag">ML</span><span class="tag">Quantum</span>
+<a class="btn-link" href="https://github.com/Vickyyy1118/Fraud-Detection" target="_blank">View Code →</a>
+</div>
+
+<div class="card">
+<h3>Chemotherapy Prediction</h3>
+<p>92.73% accurate ML model for cancer treatment prediction.</p>
+<span class="tag">Healthcare</span>
+<a class="btn-link" href="#">View Code →</a>
+</div>
+
+<div class="card">
+<h3>Learnify</h3>
+<p>AI-powered personalized learning platform.</p>
+<span class="tag">AI</span><span class="tag">EdTech</span>
+<a class="btn-link" href="https://github.com/Vickyyy1118/Learnify" target="_blank">View Code →</a>
+</div>
+
+<div class="card">
+<h3>Student Prediction</h3>
+<p>ML model to predict student performance.</p>
+<span class="tag">ML</span>
+<a class="btn-link" href="#">View Code →</a>
+</div>
+
+<div class="card">
+<h3>Portfolio</h3>
+<p>Modern personal portfolio website.</p>
+<span class="tag">Web</span>
+<a class="btn-link" href="#">View Code →</a>
+</div>
+
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Get In Touch</h2>
+<p>Feel free to reach out for collaborations or opportunities 🚀</p>
+
+<div style="max-width:600px;margin:30px auto;text-align:left">
+<form action="https://formspree.io/f/mayvlqzv" method="POST">
+<input type="text" placeholder="Your Name" required style="width:100%;padding:12px;margin:10px 0;border:none;border-radius:8px">
+<input type="email" placeholder="Your Email" required style="width:100%;padding:12px;margin:10px 0;border:none;border-radius:8px">
+<textarea placeholder="Your Message" rows="5" required style="width:100%;padding:12px;margin:10px 0;border:none;border-radius:8px"></textarea>
+<button type="submit" class="btn" style="width:100%">Send Message</button>
+</form>
+</div>
+
+<p><a href="mailto:me.haritha007@gmail.com">Send Email</a></p>
+<p><a href="https://github.com/Vickyyy1118" target="_blank">GitHub</a></p>
+<p><a href="https://www.linkedin.com/in/magapu-venkatesh-bb144925a/" target="_blank">LinkedIn</a></p>
+</section>
+
+<footer>
+<p>© 2026 Magapu Venkatesh</p>
+</footer>
+
+</body>
+</html>
